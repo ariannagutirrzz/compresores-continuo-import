@@ -1,5 +1,5 @@
 import { motion } from 'framer-motion';
-import { CheckCircle2, Factory, Cog, Droplets, Circle, Package, MapPin, Truck, Instagram } from 'lucide-react';
+import { CheckCircle2, Factory, Cog, Wrench, Circle, Package, MapPin, Truck, Instagram } from 'lucide-react';
 
 const PHOTOS = [
   "https://api.sitejourney.ai/storage/v1/object/public/site-assets/88e5a3ab-268b-4459-95cb-2d4239ab1741/pending-1776829191002/photo-2.jpeg",
@@ -19,27 +19,27 @@ export default function ServicesPage() {
     },
     {
       id: "serv-2-tratamiento-e5f6g7h8",
-      icon: <Droplets className="text-[#013cc6]" size={32} />,
-      title: "Tratamiento de Aire",
-      desc: "Soluciones para garantizar la pureza del aire comprimido, eliminando humedad, aceite y partículas contaminantes.",
+      icon: <Wrench className="text-[#013cc6]" size={32} />,
+      title: "Motores y Condensadores",
+      desc: "Disponemos de motores, condensadores y componentes clave para equipos de refrigeración y aplicaciones comerciales.",
       image: PHOTOS[1],
-      features: ["Secadores frigoríficos", "Secadores desecantes", "Filtros de línea", "Trampas de condensado"]
+      features: ["Motores para refrigeración", "Condensadores", "Componentes eléctricos", "Opciones para diferentes capacidades"]
     },
     {
       id: "serv-3-servicio-i9j0k1l2",
       icon: <Circle className="text-[#013cc6]" size={32} />,
-      title: "Servicio Técnico",
-      desc: "Mantenimiento preventivo y correctivo con técnicos especializados y herramientas de diagnóstico de última generación.",
+      title: "Asesoría Comercial",
+      desc: "Brindamos orientación para seleccionar el compresor o repuesto adecuado según su necesidad y presupuesto.",
       image: PHOTOS[2],
-      features: ["Contratos de mantenimiento", "Reparaciones de emergencia", "Overhaul de tornillos", "Análisis de vibraciones"]
+      features: ["Atención personalizada", "Guía para compra al mayor", "Soporte para compra al detal", "Recomendación de productos"]
     },
     {
       id: "serv-4-repuestos-m3n4o5p6",
       icon: <Package className="text-[#013cc6]" size={32} />,
       title: "Repuestos y Consumibles",
-      desc: "Amplio stock de repuestos originales y consumibles para asegurar que sus equipos funcionen siempre con las especificaciones del fabricante. Ofrecemos venta al mayor y detal, y realizamos sourcing de componentes especializados.",
+      desc: "Amplio stock de repuestos y consumibles para compresores y refrigeración. Ofrecemos venta al mayor y detal, con disponibilidad para clientes regionales y nacionales.",
       image: "https://images.unsplash.com/photo-1753050880836-a040f52296b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4ODY5NjV8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwc3BhcmUlMjBwYXJ0cyUyMGNvbGxlY3Rpb24lMjBzaGVsdmVzfGVufDB8MHx8fDE3NzY4MjkyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
-      features: ["Filtros de aire y aceite", "Separadores aire/aceite", "Lubricantes sintéticos", "Kits de válvulas", "Venta al mayor y detal", "Sourcing de repuestos especializados"]
+      features: ["Repuestos para compresores", "Componentes de refrigeración", "Motores y condensadores", "Accesorios y consumibles", "Venta al mayor y detal", "Disponibilidad nacional"]
     }
   ];
 
@@ -51,7 +51,7 @@ export default function ServicesPage() {
         <div id="services-header-container-c3v9k4n7" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <h1 id="services-title-d4m8k2t6" className="text-4xl md:text-6xl font-display font-bold text-[#1A1A1A] mb-6">Nuestros Servicios</h1>
           <p id="services-intro-e5p1j7r9" className="text-xl text-[#4B5563] max-w-3xl">
-            Soluciones integrales de aire comprimido diseñadas para maximizar la eficiencia y reducir los costos operativos de su planta.
+            Venta de compresores y repuestos de refrigeración para clientes al mayor y detal, con cobertura regional y nacional.
           </p>
         </div>
       </section>
@@ -100,7 +100,7 @@ export default function ServicesPage() {
         <div id="coverage-locations-container-t5y6u7i8" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 id="coverage-title-o9p0a1s2" className="text-4xl md:text-5xl font-display font-bold text-[#1A1A1A] mb-8">Cobertura Nacional y Puntos Estratégicos</h2>
           <p id="coverage-intro-d3f4g5h6" className="text-xl text-[#4B5563] max-w-3xl mx-auto mb-12">
-            Llegamos a cada rincón de Venezuela con nuestros productos y servicios. Contamos con presencia en las principales ciudades para brindarle atención y soporte técnico de primera.
+            Llegamos a cada rincón de Venezuela con compresores y repuestos de refrigeración. Contamos con presencia en las principales ciudades para brindarle atención comercial de primera.
           </p>
 
           <div id="coverage-details-grid-j7k8l9z0" className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12 mt-16">
@@ -130,7 +130,7 @@ export default function ServicesPage() {
               <MapPin className="text-[#013cc6] mb-4" size={48} id="maracaibo-icon-g1h2j3k4" />
               <h3 id="maracaibo-title-l5z6x7c8" className="text-2xl font-bold text-[#1A1A1A] mb-4">Sede Principal: Maracaibo</h3>
               <p id="maracaibo-desc-v9b0n1m2" className="text-[#4B5563] leading-relaxed">
-                Nuestra sede principal en Maracaibo ofrece un centro de ventas, servicio técnico completo y almacén para atender a la región occidental.
+                Nuestra sede principal en Maracaibo ofrece centro de ventas y almacén para atender de forma ágil a la región occidental.
               </p>
             </motion.div>
 
@@ -145,7 +145,7 @@ export default function ServicesPage() {
               <MapPin className="text-[#013cc6] mb-4" size={48} id="caracas-icon-t7y8u9i0" />
               <h3 id="caracas-title-o1p2a3s4" className="text-2xl font-bold text-[#1A1A1A] mb-4">Oficina de Ventas: Caracas</h3>
               <p id="caracas-desc-d5f6g7h8" className="text-[#4B5563] leading-relaxed">
-                Contamos con una oficina de ventas y soporte en Caracas para atender eficientemente la región central del país.
+                Contamos con presencia comercial en Caracas para atender eficientemente la región central del país.
               </p>
             </motion.div>
           </div>
@@ -160,14 +160,14 @@ export default function ServicesPage() {
           >
             <p id="instagram-cta-text-x3c4v5b6" className="text-xl text-[#4B5563] font-medium">Síguenos en Instagram para novedades y promociones:</p>
             <a 
-              href="https://instagram.com/yourcompany" 
+              href="https://www.instagram.com/compresorescontinuoimport/" 
               target="_blank" 
               rel="noopener noreferrer"
               id="instagram-link-n7m8q9w0"
-              className="inline-flex items-center gap-3 px-8 py-4 bg-[#013cc6] text-[#000000] font-bold rounded-full hover:bg-[#B45309] transition-all shadow-md"
+              className="inline-flex items-center gap-3 px-8 py-4 bg-[#013cc6] text-[#000000] font-bold rounded-full hover:bg-[#002f99] hover:text-[#FFFFFF] transition-all shadow-md"
             >
               <Instagram size={24} />
-              @YourCompany
+              @compresorescontinuoimport
             </a>
           </motion.div>
         </div>
@@ -180,13 +180,13 @@ export default function ServicesPage() {
             <Factory className="text-[#013cc6]" size={60} id="quality-icon-m5k6j7h8" />
             <div id="quality-text-g9f0d1s2">
               <h3 id="quality-title-r9v4k2n7" className="text-[#FFFFFF] text-2xl font-display font-bold">Ingeniería de Clase Mundial</h3>
-              <p id="quality-desc-s1n7k3t5" className="text-[#9CA3AF]">Trabajamos bajo los más altos estándares internacionales.</p>
+              <p id="quality-desc-s1n7k3t5" className="text-[#9CA3AF]">Trabajamos con marcas confiables y productos de alta calidad.</p>
             </div>
           </div>
           <button 
             id="quality-cta-t2m9k1v7"
             onClick={() => window.location.href = '#/contact'}
-            className="px-8 py-4 bg-[#013cc6] text-[#000000] font-bold rounded-full hover:bg-[#B45309] transition-all"
+            className="px-8 py-4 bg-[#013cc6] text-[#000000] font-bold rounded-full hover:bg-[#002f99] hover:text-[#FFFFFF] transition-all"
           >
             Solicitar Asesoría
           </button>

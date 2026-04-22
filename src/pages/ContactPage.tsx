@@ -10,7 +10,7 @@ export default function ContactPage() {
         <div id="contact-header-container-c3v9k4n7" className="max-w-7xl mx-auto px-4 text-center">
           <h1 id="contact-title-d4m8k2t6" className="text-4xl md:text-6xl font-display font-bold text-[#FFFFFF] mb-6">Hablemos de su Proyecto</h1>
           <p id="contact-intro-e5p1j7r9" className="text-[#9CA3AF] text-xl max-w-2xl mx-auto">
-            Nuestro equipo de ingenieros está listo para brindarle el soporte técnico y comercial que su industria requiere.
+            Nuestro equipo comercial está listo para ayudarle a cotizar compresores y repuestos de refrigeración para compras al mayor o detal.
           </p>
         </div>
       </section>
@@ -30,7 +30,7 @@ export default function ContactPage() {
                 formType="contact" 
                 id="contact-form-k2p8r4w6"
                 className="space-y-6"
-                successMessage="Gracias por su mensaje. Un especialista se pondrá en contacto con usted en breve."
+                successMessage="Gracias por su mensaje. Un asesor comercial se pondrá en contacto con usted en breve."
               >
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
                   <div className="flex flex-col gap-2">
@@ -81,7 +81,7 @@ export default function ContactPage() {
                     className="p-4 bg-[#F9FAFB] border border-[#E5E7EB] rounded-xl focus:ring-2 focus:ring-[#0047AB] outline-none"
                   >
                     <option>Compra de Compresor</option>
-                    <option>Servicio Técnico</option>
+                    <option>Motores y Condensadores</option>
                     <option>Repuestos</option>
                     <option>Otro</option>
                   </select>
@@ -113,7 +113,7 @@ export default function ContactPage() {
                     <div className="p-3 bg-[#FFFFFF] rounded-xl text-[#013cc6] shadow-sm"><Phone size={24} /></div>
                     <div>
                       <p className="text-sm text-[#6B7280] font-bold">Teléfono Directo</p>
-                      <a href="tel:+584126576347" className="text-lg text-[#1A1A1A] font-medium">+58 412 6576347</a>
+                      <a href="tel:+584124077778" className="text-lg text-[#1A1A1A] font-medium">+58 412-4077778</a>
                     </div>
                   </li>
                   <li className="flex gap-4">

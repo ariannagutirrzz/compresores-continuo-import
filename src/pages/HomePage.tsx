@@ -29,7 +29,7 @@ export default function HomePage() {
             animate={{ opacity: 1, y: 0 }} 
             transition={{ duration: 0.8 }}
             id="hero-heading-e5p1j7r9"
-            className="text-4xl md:text-7xl font-display font-bold text-[#FFFFFF] mb-6 leading-tight"
+            className="text-4xl md:text-7xl font-bold text-[#FFFFFF] mb-6 leading-tight"
           >
             Potencia Industrial <br /> <span className="text-[#013cc6]">Sin Interrupciones</span>
           </motion.h1>
@@ -40,7 +40,7 @@ export default function HomePage() {
             id="hero-subheading-f6x3j9v2"
             className="text-lg md:text-2xl text-[#F3F4F6] max-w-3xl mx-auto mb-10"
           >
-            Importación, mantenimiento y soporte técnico especializado en sistemas de aire comprimido para la industria más exigente.
+            Venta de compresores al mayor y detal, además de repuestos de refrigeración como motores, condensadores y más, con cobertura regional y nacional.
           </motion.p>
           <motion.div 
             initial={{ opacity: 0, y: 30 }} 
@@ -52,7 +52,7 @@ export default function HomePage() {
             <Link 
               to="/services" 
               id="hero-cta-primary-h8p4r9w3"
-              className="px-8 py-4 bg-[#013cc6] text-[#000000] font-bold rounded-full hover:bg-[#B45309] transition-all flex items-center justify-center gap-2"
+              className="px-8 py-4 bg-[#013cc6] text-[#000000] font-bold rounded-full hover:bg-[#002f99] hover:text-[#FFFFFF] transition-all flex items-center justify-center gap-2"
             >
               Ver Catálogo <ArrowRight size={20} />
             </Link>
@@ -71,10 +71,10 @@ export default function HomePage() {
       <section id="trust-strip-j1n7k3t5" className="bg-[#111827] py-10 border-b border-[#1F2937]">
         <div id="trust-container-k2p8r4w6" className="max-w-7xl mx-auto px-4 overflow-hidden">
           <div id="trust-grid-l3m9k1v7" className="grid grid-cols-2 md:grid-cols-4 gap-8 items-center justify-items-center opacity-60 grayscale">
-            <div className="text-[#FFFFFF] font-display font-bold text-xl uppercase tracking-widest">Efficiency</div>
-            <div className="text-[#FFFFFF] font-display font-bold text-xl uppercase tracking-widest">Reliability</div>
-            <div className="text-[#FFFFFF] font-display font-bold text-xl uppercase tracking-widest">Innovation</div>
-            <div className="text-[#FFFFFF] font-display font-bold text-xl uppercase tracking-widest">Precision</div>
+            <div className="text-[#FFFFFF] font-display font-bold text-xl uppercase tracking-widest">Eficiencia</div>
+            <div className="text-[#FFFFFF] font-display font-bold text-xl uppercase tracking-widest">Flexibilidad</div>
+            <div className="text-[#FFFFFF] font-display font-bold text-xl uppercase tracking-widest">Innovación</div>
+            <div className="text-[#FFFFFF] font-display font-bold text-xl uppercase tracking-widest">Precisión</div>
           </div>
         </div>
       </section>
@@ -83,15 +83,15 @@ export default function HomePage() {
       <section id="quick-services-m4p2r5w9" className="py-24 bg-[#FFFFFF]">
         <div id="qs-container-n5n8k6t2" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div id="qs-header-o6x3j9v1" className="text-center mb-16">
-            <h2 id="qs-title-p7m1k4t8" className="text-3xl md:text-5xl font-display font-bold text-[#1A1A1A] mb-4">Servicios de Clase Mundial</h2>
+            <h2 id="qs-title-p7m1k4t8" className="text-3xl md:text-5xl font-display font-bold text-[#1A1A1A] mb-4">Servicios a Nivel Nacional</h2>
             <div id="qs-underline-q8p5r2w4" className="w-24 h-1 bg-[#013cc6] mx-auto"></div>
           </div>
 
           <div id="qs-grid-r9v4k2n7" className="grid grid-cols-1 md:grid-cols-3 gap-10">
-            {[ 
-              { icon: <ShieldCheck size={40} />, title: "Calidad Garantizada", desc: "Importamos solo las mejores marcas internacionales con certificación de fábrica." },
-              { icon: <Zap size={40} />, title: "Eficiencia Energética", desc: "Optimizamos sus procesos para reducir el consumo eléctrico hasta en un 30%." },
-              { icon: <Settings size={40} />, title: "Soporte 24/7", desc: "Nuestro equipo técnico está listo para atender emergencias en cualquier momento." }
+            {[
+              { icon: <ShieldCheck size={40} />, title: "Marcas Confiables", desc: "Importamos compresores y repuestos de marcas reconocidas para garantizar desempeño y durabilidad." },
+              { icon: <Zap size={40} />, title: "Venta Mayor y Detal", desc: "Atendemos compras al mayor y al detal para clientes comerciales, técnicos y particulares." },
+              { icon: <Settings size={40} />, title: "Repuestos de Refrigeración", desc: "Contamos con motores, condensadores y una línea variada de productos para refrigeración." }
             ].map((service, i) => (
               <motion.div 
                 key={i} 
@@ -123,9 +123,9 @@ export default function HomePage() {
             </div>
             <div id="ap-content-col-c2p8r4w6" className="w-full lg:w-1/2">
               <h4 id="ap-label-d3m9k1v7" className="text-[#0047AB] font-bold tracking-widest uppercase mb-4">Nuestra Empresa</h4>
-              <h2 id="ap-title-e4x5j8v2" className="text-3xl md:text-5xl font-display font-bold text-[#1A1A1A] mb-8">Expertos en Aire Comprimido con Visión Global</h2>
+              <h2 id="ap-title-e4x5j8v2" className="text-3xl md:text-5xl font-display font-bold text-[#1A1A1A] mb-8">Enfocados en brindar la mejor calidad en marcas internacionales industriales a nivel nacional</h2>
               <p id="ap-text-f5p2r5w9" className="text-[#4B5563] text-lg mb-8 leading-relaxed">
-                En Compresores Continuo Import C.A., nos dedicamos a proporcionar soluciones integrales que mantienen el pulso de la industria. Con sede en Maracaibo, conectamos el mercado nacional con las mejores tecnologías mundiales.
+                En Compresores Continuo Import C.A., comercializamos compresores y repuestos de refrigeración con atención cercana desde Maracaibo para toda Venezuela, ofreciendo disponibilidad y respaldo en cada compra.
               </p>
               <div id="ap-stats-g6n8k6t2" className="grid grid-cols-2 gap-8 mb-10">
                 <div>
@@ -147,7 +147,7 @@ export default function HomePage() {
               {/* Instagram Link Placeholder */}
               <div id="ap-instagram-link-p1q2r3s4" className="mt-6">
                 <a
-                  href="#" 
+                  href="https://www.instagram.com/compresorescontinuoimport/" 
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-2 text-[#0047AB] hover:text-[#003366] transition-colors"
@@ -166,10 +166,10 @@ export default function HomePage() {
         <div id="cta-blur-j9m2k5t1" className="absolute top-0 right-0 w-96 h-96 bg-[#FFFFFF]/10 blur-[100px] rounded-full"></div>
         <div id="cta-container-k1n7k3t5" className="max-w-7xl mx-auto px-4 text-center relative z-10">
           <h2 id="cta-title-l2p8r4w6" className="text-3xl md:text-5xl font-display font-bold text-[#FFFFFF] mb-8">
-            ¿Su empresa necesita potencia confiable?
+            ¿Necesita compresores o repuestos confiables?
           </h2>
           <p id="cta-desc-m3m9k1v7" className="text-[#E5E7EB] text-xl mb-10 max-w-2xl mx-auto">
-            Contáctenos hoy mismo para un diagnóstico gratuito de su sistema de aire comprimido.
+            Contáctenos hoy mismo y reciba asesoría comercial para compras al mayor o detal en todo el país.
           </p>
           <Link 
             to="/contact" 

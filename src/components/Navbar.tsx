@@ -2,7 +2,7 @@ import { useState, useEffect } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { Menu, X, Phone } from 'lucide-react';
 
-const LOGO_URL = "https://api.sitejourney.ai/storage/v1/object/public/site-assets/88e5a3ab-268b-4459-95cb-2d4239ab1741/pending-1776829191002/logo.jpeg";
+const LOGO_URL = "/logo-cci.png";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -57,7 +57,7 @@ export default function Navbar() {
           <Link
             to="/contact"
             id="nav-cta-button-h9m3k7t1"
-            className={`px-6 py-2 rounded-full text-sm font-bold transition-all ${navTheme === 'transparent' ? 'bg-[#013cc6] text-[#000000] hover:bg-[#B45309]' : 'bg-[#0047AB] text-[#FFFFFF] hover:bg-[#003366]'}`}
+            className={`px-6 py-2 rounded-full text-sm font-bold transition-all ${navTheme === 'transparent' ? 'bg-[#013cc6] text-[#000000] hover:bg-[#002f99] hover:text-[#FFFFFF]' : 'bg-[#0047AB] text-[#FFFFFF] hover:bg-[#003366]'}`}
           >
             Cotizar Ahora
           </Link>
@@ -95,12 +95,12 @@ export default function Navbar() {
             <div id="mobile-menu-contact-o8m4k2t5" className="flex flex-col items-center gap-4 pt-8 border-t border-[#E5E7EB] w-2/3">
               <p id="mobile-menu-phone-label-p9v3k1n7" className="text-[#4B5563] text-sm drop-shadow-sm">¿Necesitas ayuda?</p>
               <a 
-                href="tel:+584126576347" 
+                href="tel:+584124077778" 
                 id="mobile-menu-phone-link-q1x5k8m2"
                 className="flex items-center gap-2 text-xl font-bold text-[#0047AB] drop-shadow-sm"
               >
                 <Phone size={20} />
-                +58 412 6576347
+                +58 412-4077778
               </a>
             </div>
           </div>

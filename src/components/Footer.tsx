@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom';
 import { Phone, Mail, MapPin, Instagram, Facebook } from 'lucide-react';
 
-const LOGO_URL = "https://api.sitejourney.ai/storage/v1/object/public/site-assets/88e5a3ab-268b-4459-95cb-2d4239ab1741/pending-1776829191002/logo.jpeg";
+const LOGO_URL = "/logo-cci.png";
 
 export default function Footer() {
   return (
@@ -15,11 +15,11 @@ export default function Footer() {
               <img src={LOGO_URL} alt="Logo" className="h-16 w-auto object-contain" id="footer-logo-img-w7n3r5p2" />
             </div>
             <p id="footer-description-x8x2k4m9" className="text-[#9CA3AF] text-sm leading-relaxed">
-              Líderes en importación y mantenimiento de compresores industriales de alta gama. Potenciamos la industria venezolana con tecnología de vanguardia y servicio técnico certificado.
+              Venta de compresores al mayor y detal, además de repuestos para refrigeración como motores y condensadores, con cobertura regional y nacional.
             </p>
             <div id="footer-socials-y9v1k3n7" className="flex space-x-4">
-              <a href="#" id="social-ig-z1x5k8m2" className="p-2 bg-[#1F2937] rounded-full text-[#FFFFFF] hover:bg-[#0047AB] transition-colors"><Instagram size={20} /></a>
-              <a href="#" id="social-fb-a2n4k6t8" className="p-2 bg-[#1F2937] rounded-full text-[#FFFFFF] hover:bg-[#0047AB] transition-colors"><Facebook size={20} /></a>
+              <a href="https://www.instagram.com/compresorescontinuoimport/" target="_blank" rel="noopener noreferrer" id="social-ig-z1x5k8m2" className="p-2 bg-[#1F2937] rounded-full text-[#FFFFFF] hover:bg-[#0047AB] transition-colors"><Instagram size={20} /></a>
+              <a href="https://www.facebook.com/share/18Q8EMut1p/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" id="social-fb-a2n4k6t8" className="p-2 bg-[#1F2937] rounded-full text-[#FFFFFF] hover:bg-[#0047AB] transition-colors"><Facebook size={20} /></a>
             </div>
           </div>
 
@@ -38,10 +38,10 @@ export default function Footer() {
           <div id="footer-services-col-i1v7k5m3" className="flex flex-col space-y-6">
             <h4 id="footer-services-title-j2n8k4t9" className="text-[#FFFFFF] font-display font-bold text-xl">Especialidades</h4>
             <ul id="footer-services-list-k3p9r2w5" className="flex flex-col space-y-3">
-              <li id="footer-service-item-1-l4x1j7v8" className="text-[#9CA3AF] text-sm">Compresores de Tornillo</li>
-              <li id="footer-service-item-2-m5k3n9t2" className="text-[#9CA3AF] text-sm">Secadores de Aire</li>
-              <li id="footer-service-item-3-n6p2j5r4" className="text-[#9CA3AF] text-sm">Sistemas de Filtración</li>
-              <li id="footer-service-item-4-o7v8k1m3" className="text-[#9CA3AF] text-sm">Repuestos Originales</li>
+              <li id="footer-service-item-1-l4x1j7v8" className="text-[#9CA3AF] text-sm">Compresores al Mayor y Detal</li>
+              <li id="footer-service-item-2-m5k3n9t2" className="text-[#9CA3AF] text-sm">Motores para Refrigeración</li>
+              <li id="footer-service-item-3-n6p2j5r4" className="text-[#9CA3AF] text-sm">Condensadores</li>
+              <li id="footer-service-item-4-o7v8k1m3" className="text-[#9CA3AF] text-sm">Repuestos Variados</li>
             </ul>
           </div>
 
@@ -55,7 +55,7 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="text-[#013cc6] flex-shrink-0" size={18} />
-                <a href="tel:+584126576347" id="footer-phone-t3m9k1v5" className="text-[#9CA3AF] hover:text-[#FFFFFF] text-sm">+58 412 6576347</a>
+                <a href="tel:+584124077778" id="footer-phone-t3m9k1v5" className="text-[#9CA3AF] hover:text-[#FFFFFF] text-sm">+58 412-4077778</a>
               </li>
               <li className="flex items-center gap-3">
                 <Mail className="text-[#013cc6] flex-shrink-0" size={18} />
@@ -66,16 +66,7 @@ export default function Footer() {
         </div>
 
         <div id="footer-bottom-v5x3j6n1" className="pt-8 border-t border-[#1F2937] flex flex-col md:flex-row justify-between items-center gap-4">
-          <p id="footer-copyright-w6m8k2t4" className="text-[#6B7280] text-xs">
-            © {new Date().getFullYear()} Compresores Continuo Import C.A. Todos los derechos reservados.
-          </p>
-          <a 
-            href="https://sitejourney.ai" 
-            id="footer-badge-x7p9r1w5"
-            className="bg-[#1c4b8e] text-[#ffffff] text-[10px] px-3 py-1 rounded-full font-medium transition-opacity hover:opacity-90"
-          >
-            Made with SiteJourney.ai
-          </a>
+         
         </div>
       </div>
     </footer>

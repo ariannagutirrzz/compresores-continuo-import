@@ -19,10 +19,10 @@ export default function AboutPage() {
             id="about-title-d4m8k2t6"
             className="text-4xl md:text-6xl font-display font-bold text-[#FFFFFF] mb-6"
           >
-            Pasión por la <span className="text-[#013cc6]">Excelencia Industrial</span>
+            Especialistas en <span className="text-[#013cc6]">Compresores y Repuestos</span>
           </motion.h1>
           <p id="about-intro-e5p1j7r9" className="text-[#9CA3AF] text-xl max-w-3xl mx-auto">
-            Desde Maracaibo para toda Venezuela, brindamos soluciones de aire comprimido que impulsan el crecimiento y la productividad de nuestros clientes.
+            Desde Maracaibo para toda Venezuela, ofrecemos venta de compresores al mayor y detal, junto con una amplia variedad de repuestos de refrigeración para clientes regionales y nacionales.
           </p>
         </div>
       </section>
@@ -34,10 +34,10 @@ export default function AboutPage() {
             <div id="story-text-i9v1k6n4">
               <h2 id="story-heading-j1n7k3t5" className="text-3xl font-display font-bold text-[#1A1A1A] mb-6">Nuestra Historia</h2>
               <p id="story-p1-k2p8r4w6" className="text-[#4B5563] text-lg mb-6 leading-relaxed">
-                Compresores Continuo Import C.A. nació con el firme propósito de llenar el vacío en el soporte técnico especializado y el suministro de equipos industriales de alta fidelidad en la región occidente de Venezuela.
+                Compresores Continuo Import C.A. nació con el propósito de fortalecer el mercado de compresores en la región occidental de Venezuela, ofreciendo soluciones confiables para venta al mayor y detal.
               </p>
               <p id="story-p2-l3m9k1v7" className="text-[#4B5563] text-lg mb-8 leading-relaxed">
-                Lo que comenzó como una pequeña empresa de servicio técnico se ha transformado en un referente de importación, representando marcas globales y manteniendo operativos los procesos críticos de empresas en sectores como el alimentario, petrolero y manufacturero.
+                Con el tiempo, nos consolidamos como una empresa de referencia en importación y comercialización, incorporando motores, condensadores y una línea variada de productos de refrigeración para atender necesidades regionales y nacionales.
               </p>
               <div id="story-values-m4p2r5w9" className="grid grid-cols-1 sm:grid-cols-2 gap-6">
                 <div className="flex items-start gap-4">
@@ -75,14 +75,14 @@ export default function AboutPage() {
               <Target id="mission-icon-u3x5j8v2" className="text-[#013cc6] mb-6" size={48} />
               <h3 id="mission-title-v4p2r5w9" className="text-3xl font-display font-bold text-[#1A1A1A] mb-6">Misión</h3>
               <p id="mission-text-w5n8k6t2" className="text-[#4B5563] text-lg leading-relaxed">
-                Proveer soluciones industriales de aire comprimido a través de la importación de equipos de alta eficiencia y la prestación de servicios técnicos de excelencia, garantizando la continuidad operativa y rentabilidad de nuestros clientes.
+                Comercializar compresores y repuestos de refrigeración al mayor y detal, con disponibilidad, asesoría y atención responsable para impulsar la operación de nuestros clientes en todo el país.
               </p>
             </div>
             <div id="vision-card-x6p1j7r9" className="bg-[#1A1A1A] p-12 rounded-3xl shadow-lg">
               <Eye id="vision-icon-y7x3j9v2" className="text-[#013cc6] mb-6" size={48} />
               <h3 id="vision-title-z8m2k5t1" className="text-3xl font-display font-bold text-[#FFFFFF] mb-6">Visión</h3>
               <p id="vision-text-a9v1k6n4" className="text-[#9CA3AF] text-lg leading-relaxed">
-                Consolidarnos como la empresa líder en Venezuela para el año 2030 en sistemas de aire comprimido, siendo reconocidos por nuestra innovación tecnológica, ética profesional y compromiso inquebrantable con el desarrollo industrial del país.
+                Consolidarnos como la empresa líder en Venezuela para el año 2030 en la venta de compresores y repuestos de refrigeración, reconocida por su cobertura nacional, confianza comercial y compromiso con cada cliente.
               </p>
             </div>
           </div>
