@@ -31,7 +31,7 @@ export default function HomePage() {
             id="hero-heading-e5p1j7r9"
             className="text-4xl md:text-7xl font-display font-bold text-[#FFFFFF] mb-6 leading-tight"
           >
-            Potencia Industrial <br /> <span className="text-[#D97706]">Sin Interrupciones</span>
+            Potencia Industrial <br /> <span className="text-[#013cc6]">Sin Interrupciones</span>
           </motion.h1>
           <motion.p 
             initial={{ opacity: 0, y: 30 }} 
@@ -52,7 +52,7 @@ export default function HomePage() {
             <Link 
               to="/services" 
               id="hero-cta-primary-h8p4r9w3"
-              className="px-8 py-4 bg-[#D97706] text-[#000000] font-bold rounded-full hover:bg-[#B45309] transition-all flex items-center justify-center gap-2"
+              className="px-8 py-4 bg-[#013cc6] text-[#000000] font-bold rounded-full hover:bg-[#B45309] transition-all flex items-center justify-center gap-2"
             >
               Ver Catálogo <ArrowRight size={20} />
             </Link>
@@ -84,7 +84,7 @@ export default function HomePage() {
         <div id="qs-container-n5n8k6t2" className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div id="qs-header-o6x3j9v1" className="text-center mb-16">
             <h2 id="qs-title-p7m1k4t8" className="text-3xl md:text-5xl font-display font-bold text-[#1A1A1A] mb-4">Servicios de Clase Mundial</h2>
-            <div id="qs-underline-q8p5r2w4" className="w-24 h-1 bg-[#D97706] mx-auto"></div>
+            <div id="qs-underline-q8p5r2w4" className="w-24 h-1 bg-[#013cc6] mx-auto"></div>
           </div>
 
           <div id="qs-grid-r9v4k2n7" className="grid grid-cols-1 md:grid-cols-3 gap-10">
@@ -129,11 +129,11 @@ export default function HomePage() {
               </p>
               <div id="ap-stats-g6n8k6t2" className="grid grid-cols-2 gap-8 mb-10">
                 <div>
-                  <p className="text-4xl font-bold text-[#D97706]">15+</p>
+                  <p className="text-4xl font-bold text-[#013cc6]">15+</p>
                   <p className="text-[#4B5563] font-medium">Años de Experiencia</p>
                 </div>
                 <div>
-                  <p className="text-4xl font-bold text-[#D97706]">500+</p>
+                  <p className="text-4xl font-bold text-[#013cc6]">500+</p>
                   <p className="text-[#4B5563] font-medium">Clientes Satisfechos</p>
                 </div>
               </div>

@@ -50,15 +50,15 @@ export default function Footer() {
             <h4 id="footer-contact-title-q9p3j6n1" className="text-[#FFFFFF] font-display font-bold text-xl">Contacto Directo</h4>
             <ul id="footer-contact-list-r1x7k9m2" className="flex flex-col space-y-4">
               <li className="flex items-start gap-3">
-                <MapPin className="text-[#D97706] flex-shrink-0" size={18} />
+                <MapPin className="text-[#013cc6] flex-shrink-0" size={18} />
                 <span id="footer-addr-s2n4k6t8" className="text-[#9CA3AF] text-sm">M8PM+JFX, Maracaibo 4005, Zulia, Venezuela</span>
               </li>
               <li className="flex items-center gap-3">
-                <Phone className="text-[#D97706] flex-shrink-0" size={18} />
+                <Phone className="text-[#013cc6] flex-shrink-0" size={18} />
                 <a href="tel:+584126576347" id="footer-phone-t3m9k1v5" className="text-[#9CA3AF] hover:text-[#FFFFFF] text-sm">+58 412 6576347</a>
               </li>
               <li className="flex items-center gap-3">
-                <Mail className="text-[#D97706] flex-shrink-0" size={18} />
+                <Mail className="text-[#013cc6] flex-shrink-0" size={18} />
                 <a href="mailto:compresorescontinuoimportca@gmail.com" id="footer-email-u4p7r2w9" className="text-[#9CA3AF] hover:text-[#FFFFFF] text-sm break-all">compresorescontinuoimportca@gmail.com</a>
               </li>
             </ul>

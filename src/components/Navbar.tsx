@@ -49,7 +49,7 @@ export default function Navbar() {
               key={link.path}
               to={link.path}
               id={`nav-link-${link.name.toLowerCase()}-g8x4j2v9`}
-              className={`text-sm font-semibold transition-colors ${navTheme === 'transparent' ? 'text-[#FFFFFF] hover:text-[#D97706]' : 'text-[#1A1A1A] hover:text-[#0047AB]'}`}
+              className={`text-sm font-semibold transition-colors ${navTheme === 'transparent' ? 'text-[#FFFFFF] hover:text-[#013cc6]' : 'text-[#1A1A1A] hover:text-[#0047AB]'}`}
             >
               {link.name}
             </Link>
@@ -57,7 +57,7 @@ export default function Navbar() {
           <Link
             to="/contact"
             id="nav-cta-button-h9m3k7t1"
-            className={`px-6 py-2 rounded-full text-sm font-bold transition-all ${navTheme === 'transparent' ? 'bg-[#D97706] text-[#000000] hover:bg-[#B45309]' : 'bg-[#0047AB] text-[#FFFFFF] hover:bg-[#003366]'}`}
+            className={`px-6 py-2 rounded-full text-sm font-bold transition-all ${navTheme === 'transparent' ? 'bg-[#013cc6] text-[#000000] hover:bg-[#B45309]' : 'bg-[#0047AB] text-[#FFFFFF] hover:bg-[#003366]'}`}
           >
             Cotizar Ahora
           </Link>

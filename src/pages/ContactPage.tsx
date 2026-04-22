@@ -110,28 +110,28 @@ export default function ContactPage() {
                 <h3 id="info-title-1-n5n8k6t2" className="text-2xl font-display font-bold text-[#1A1A1A] mb-6">Información de Contacto</h3>
                 <ul id="info-list-o6x3j9v1" className="space-y-6">
                   <li className="flex gap-4">
-                    <div className="p-3 bg-[#FFFFFF] rounded-xl text-[#D97706] shadow-sm"><Phone size={24} /></div>
+                    <div className="p-3 bg-[#FFFFFF] rounded-xl text-[#013cc6] shadow-sm"><Phone size={24} /></div>
                     <div>
                       <p className="text-sm text-[#6B7280] font-bold">Teléfono Directo</p>
                       <a href="tel:+584126576347" className="text-lg text-[#1A1A1A] font-medium">+58 412 6576347</a>
                     </div>
                   </li>
                   <li className="flex gap-4">
-                    <div className="p-3 bg-[#FFFFFF] rounded-xl text-[#D97706] shadow-sm"><Mail size={24} /></div>
+                    <div className="p-3 bg-[#FFFFFF] rounded-xl text-[#013cc6] shadow-sm"><Mail size={24} /></div>
                     <div>
                       <p className="text-sm text-[#6B7280] font-bold">Correo Electrónico</p>
                       <a href="mailto:compresorescontinuoimportca@gmail.com" className="text-lg text-[#1A1A1A] font-medium break-all">compresorescontinuoimportca@gmail.com</a>
                     </div>
                   </li>
                   <li className="flex gap-4">
-                    <div className="p-3 bg-[#FFFFFF] rounded-xl text-[#D97706] shadow-sm"><MapPin size={24} /></div>
+                    <div className="p-3 bg-[#FFFFFF] rounded-xl text-[#013cc6] shadow-sm"><MapPin size={24} /></div>
                     <div>
                       <p className="text-sm text-[#6B7280] font-bold">Ubicación</p>
                       <p className="text-lg text-[#1A1A1A] font-medium">M8PM+JFX, Maracaibo 4005, Zulia, Venezuela</p>
                     </div>
                   </li>
                   <li className="flex gap-4">
-                    <div className="p-3 bg-[#FFFFFF] rounded-xl text-[#D97706] shadow-sm"><Clock size={24} /></div>
+                    <div className="p-3 bg-[#FFFFFF] rounded-xl text-[#013cc6] shadow-sm"><Clock size={24} /></div>
                     <div>
                       <p className="text-sm text-[#6B7280] font-bold">Horario de Atención</p>
                       <p className="text-lg text-[#1A1A1A] font-medium">Lun - Vie: 8:00 AM - 5:00 PM</p>

@@ -11,7 +11,7 @@ export default function ServicesPage() {
   const services = [
     {
       id: "serv-1-compresores-a1b2c3d4",
-      icon: <Cog className="text-[#D97706]" size={32} />,
+      icon: <Cog className="text-[#013cc6]" size={32} />,
       title: "Venta de Compresores",
       desc: "Importamos y distribuimos compresores de tornillo, pistón y centrífugos, con opciones especializadas para pequeñas y grandes industrias, de las marcas más prestigiosas del mercado internacional.",
       image: PHOTOS[0],
@@ -19,7 +19,7 @@ export default function ServicesPage() {
     },
     {
       id: "serv-2-tratamiento-e5f6g7h8",
-      icon: <Droplets className="text-[#D97706]" size={32} />,
+      icon: <Droplets className="text-[#013cc6]" size={32} />,
       title: "Tratamiento de Aire",
       desc: "Soluciones para garantizar la pureza del aire comprimido, eliminando humedad, aceite y partículas contaminantes.",
       image: PHOTOS[1],
@@ -27,7 +27,7 @@ export default function ServicesPage() {
     },
     {
       id: "serv-3-servicio-i9j0k1l2",
-      icon: <Circle className="text-[#D97706]" size={32} />,
+      icon: <Circle className="text-[#013cc6]" size={32} />,
       title: "Servicio Técnico",
       desc: "Mantenimiento preventivo y correctivo con técnicos especializados y herramientas de diagnóstico de última generación.",
       image: PHOTOS[2],
@@ -35,7 +35,7 @@ export default function ServicesPage() {
     },
     {
       id: "serv-4-repuestos-m3n4o5p6",
-      icon: <Package className="text-[#D97706]" size={32} />,
+      icon: <Package className="text-[#013cc6]" size={32} />,
       title: "Repuestos y Consumibles",
       desc: "Amplio stock de repuestos originales y consumibles para asegurar que sus equipos funcionen siempre con las especificaciones del fabricante. Ofrecemos venta al mayor y detal, y realizamos sourcing de componentes especializados.",
       image: "https://images.unsplash.com/photo-1753050880836-a040f52296b2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w4ODY5NjV8MHwxfHNlYXJjaHwxfHxpbmR1c3RyaWFsJTIwc3BhcmUlMjBwYXJ0cyUyMGNvbGxlY3Rpb24lMjBzaGVsdmVzfGVufDB8MHx8fDE3NzY4MjkyNjN8MA&ixlib=rb-4.1.0&q=80&w=1080",
@@ -112,7 +112,7 @@ export default function ServicesPage() {
               id="shipping-card-x1c2v3b4"
               className="bg-white p-8 rounded-2xl shadow-lg border border-[#E5E7EB] flex flex-col items-center"
             >
-              <Truck className="text-[#D97706] mb-4" size={48} id="shipping-icon-n5m6q7w8" />
+              <Truck className="text-[#013cc6] mb-4" size={48} id="shipping-icon-n5m6q7w8" />
               <h3 id="shipping-title-e9r0t1y2" className="text-2xl font-bold text-[#1A1A1A] mb-4">Envíos a Nivel Nacional</h3>
               <p id="shipping-desc-u3i4o5p6" className="text-[#4B5563] leading-relaxed">
                 Realizamos envíos a nivel nacional, asegurando que sus equipos y repuestos lleguen a su destino de forma rápida y segura en todo el territorio venezolano.
@@ -127,7 +127,7 @@ export default function ServicesPage() {
               id="maracaibo-card-a7s8d9f0"
               className="bg-white p-8 rounded-2xl shadow-lg border border-[#E5E7EB] flex flex-col items-center"
             >
-              <MapPin className="text-[#D97706] mb-4" size={48} id="maracaibo-icon-g1h2j3k4" />
+              <MapPin className="text-[#013cc6] mb-4" size={48} id="maracaibo-icon-g1h2j3k4" />
               <h3 id="maracaibo-title-l5z6x7c8" className="text-2xl font-bold text-[#1A1A1A] mb-4">Sede Principal: Maracaibo</h3>
               <p id="maracaibo-desc-v9b0n1m2" className="text-[#4B5563] leading-relaxed">
                 Nuestra sede principal en Maracaibo ofrece un centro de ventas, servicio técnico completo y almacén para atender a la región occidental.
@@ -142,7 +142,7 @@ export default function ServicesPage() {
               id="caracas-card-q3w4e5r6"
               className="bg-white p-8 rounded-2xl shadow-lg border border-[#E5E7EB] flex flex-col items-center"
             >
-              <MapPin className="text-[#D97706] mb-4" size={48} id="caracas-icon-t7y8u9i0" />
+              <MapPin className="text-[#013cc6] mb-4" size={48} id="caracas-icon-t7y8u9i0" />
               <h3 id="caracas-title-o1p2a3s4" className="text-2xl font-bold text-[#1A1A1A] mb-4">Oficina de Ventas: Caracas</h3>
               <p id="caracas-desc-d5f6g7h8" className="text-[#4B5563] leading-relaxed">
                 Contamos con una oficina de ventas y soporte en Caracas para atender eficientemente la región central del país.
@@ -164,7 +164,7 @@ export default function ServicesPage() {
               target="_blank" 
               rel="noopener noreferrer"
               id="instagram-link-n7m8q9w0"
-              className="inline-flex items-center gap-3 px-8 py-4 bg-[#D97706] text-[#000000] font-bold rounded-full hover:bg-[#B45309] transition-all shadow-md"
+              className="inline-flex items-center gap-3 px-8 py-4 bg-[#013cc6] text-[#000000] font-bold rounded-full hover:bg-[#B45309] transition-all shadow-md"
             >
               <Instagram size={24} />
               @YourCompany
@@ -177,7 +177,7 @@ export default function ServicesPage() {
       <section id="quality-section-p7m1k4t8" className="py-16 bg-[#111827]">
         <div id="quality-container-q8p5r2w4" className="max-w-7xl mx-auto px-4 flex flex-col md:flex-row items-center justify-between gap-8">
           <div id="quality-info-v1c2b3n4" className="flex items-center gap-6">
-            <Factory className="text-[#D97706]" size={60} id="quality-icon-m5k6j7h8" />
+            <Factory className="text-[#013cc6]" size={60} id="quality-icon-m5k6j7h8" />
             <div id="quality-text-g9f0d1s2">
               <h3 id="quality-title-r9v4k2n7" className="text-[#FFFFFF] text-2xl font-display font-bold">Ingeniería de Clase Mundial</h3>
               <p id="quality-desc-s1n7k3t5" className="text-[#9CA3AF]">Trabajamos bajo los más altos estándares internacionales.</p>
@@ -186,7 +186,7 @@ export default function ServicesPage() {
           <button 
             id="quality-cta-t2m9k1v7"
             onClick={() => window.location.href = '#/contact'}
-            className="px-8 py-4 bg-[#D97706] text-[#000000] font-bold rounded-full hover:bg-[#B45309] transition-all"
+            className="px-8 py-4 bg-[#013cc6] text-[#000000] font-bold rounded-full hover:bg-[#B45309] transition-all"
           >
             Solicitar Asesoría
           </button>
